@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#08090d">
   <meta name="description" content="An ancient signal. A forgotten civilization. Begin your journey beyond the known universe in NEBULA.">
+  <meta property="og:title" content="NEBULA - Beyond the Known Universe">
+  <meta property="og:description" content="Explore forgotten worlds and uncover the signal beyond the stars.">
+  <meta property="og:type" content="website">
   <title>NEBULA — Beyond the Known Universe</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='27' fill='%2308090d' stroke='%2365d9f2' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='27' ry='9' fill='none' stroke='%2365d9f2' stroke-width='2' transform='rotate(-35 32 32)'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%2365d9f2'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,16 +21,16 @@
 
   <header class="site-header">
     <nav class="nav-shell" aria-label="Main navigation">
-      <a class="wordmark" href="24-home-brand.html" aria-label="NEBULA home"><span class="wordmark-mark" aria-hidden="true"></span>NEBULA</a>
+      <a class="wordmark" href="#home" aria-label="NEBULA home"><span class="wordmark-mark" aria-hidden="true"></span>NEBULA</a>
       <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
       <label class="menu-button" for="menu-toggle" aria-label="Open navigation menu"><span></span><span></span></label>
       <ul class="nav-links">
-        <li><a href="24-home-nav.html">Home</a></li>
-        <li><a href="24-universe-nav.html">Universe</a></li>
-        <li><a href="24-archive-nav.html">Archive</a></li>
-        <li><a href="24-story-nav.html">Story</a></li>
-        <li><a href="24-media-nav.html">Media</a></li>
-        <li class="mobile-preorder"><a href="24-preorder-mobile.html">Pre-order <span aria-hidden="true">↗</span></a></li>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#universe">Universe</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#media">Media</a></li>
+        <li class="mobile-preorder"><a href="24-preorder-header.html">Pre-order <span aria-hidden="true">↗</span></a></li>
       </ul>
       <a class="nav-cta" href="24-preorder-header.html">Pre-order <span aria-hidden="true">↗</span></a>
     </nav>
@@ -38,6 +42,11 @@
       <div class="hero-planet" role="img" aria-label="A vast blue planet rising over an alien horizon"></div>
       <div class="hero-landscape" aria-hidden="true"></div>
       <div class="hero-haze" aria-hidden="true"></div>
+      <div class="hero-hud" aria-hidden="true">
+        <span class="hud-label">DEEP SPACE SCAN</span>
+        <span class="hud-radar"><i></i></span>
+        <span class="hud-readout"><i></i> SIGNAL LOCKED <b>09.84</b></span>
+      </div>
       <div class="hero-content">
         <p class="eyebrow hero-eyebrow"><span class="signal-dot"></span> A new frontier awaits</p>
         <h1 id="hero-title">NEBULA</h1>
@@ -49,7 +58,7 @@
         </div>
       </div>
       <div class="hero-coordinate" aria-hidden="true"><span>SECTOR 09</span><span>UNKNOWN TERRITORY</span></div>
-      <a class="scroll-cue" href="24-scroll-explore.html"><span class="scroll-line"></span> Scroll to explore</a>
+      <a class="scroll-cue" href="#universe"><span class="scroll-line"></span> Scroll to explore</a>
       <div class="hero-index" aria-hidden="true">01 <span>/</span> 06</div>
     </section>
 
@@ -98,21 +107,21 @@
           <p class="section-intro">Across the frontier, fragments of a forgotten civilization reveal a story humanity was never meant to find.</p>
         </div>
         <div class="archive-grid">
-          <a class="archive-card archive-signal reveal" href="24-first-signal-card.html" aria-label="Open the first signal report">
+          <a class="archive-card archive-signal reveal" href="24-first-signal.html" aria-label="Open the first signal report">
             <div class="archive-top"><span>TRANSMISSION / 001</span><span class="archive-symbol" aria-hidden="true"></span></div>
             <p class="archive-type">ORIGIN UNKNOWN</p>
             <h3>THE FIRST<br>SIGNAL</h3>
             <p class="archive-description">A repeating pattern, older than recorded spaceflight, reaches us from beyond the mapped edge of the galaxy.</p>
             <span class="archive-status"><span class="signal-dot"></span> SOURCE UNRESOLVED</span>
           </a>
-          <a class="archive-card archive-ruins reveal" href="24-lost-archives-card.html" aria-label="Open the lost archives field notes">
+          <a class="archive-card archive-ruins reveal" href="24-lost-archives.html" aria-label="Open the lost archives field notes">
             <div class="archive-top"><span>FIELD NOTES / 002</span><span class="archive-symbol" aria-hidden="true"></span></div>
             <p class="archive-type">ARTIFACTS RECOVERED</p>
             <h3>THE LOST<br>ARCHIVES</h3>
             <p class="archive-description">Across distant worlds, the same markings appear in stone, ice, and the remains of places that should not exist.</p>
             <span class="archive-status"><span class="signal-dot"></span> 04 SITES IDENTIFIED</span>
           </a>
-          <a class="archive-card archive-awakening reveal" href="24-awakening-card.html" aria-label="Open the awakening anomaly report">
+          <a class="archive-card archive-awakening reveal" href="24-awakening.html" aria-label="Open the awakening anomaly report">
             <div class="archive-top"><span>ANOMALY / 003</span><span class="archive-symbol" aria-hidden="true"></span></div>
             <p class="archive-type">ACTIVITY INCREASING</p>
             <h3>THE<br>AWAKENING</h3>
@@ -148,7 +157,7 @@
           <p class="section-intro">A vast, untamed frontier. The choices that shape it are yours to make.</p>
         </div>
         <div class="feature-grid">
-          <a class="feature-card feature-explore reveal" href="24-explore-card.html" aria-label="Explore the frontier">
+          <a class="feature-card feature-explore reveal" href="24-explore.html" aria-label="Explore the frontier">
             <span class="feature-count">01 — RANGE</span>
             <div class="feature-card-copy"><span class="feature-index">01</span><h3>EXPLORE</h3><p>Discover mysterious planets and forgotten civilizations.</p></div>
           </a>
@@ -156,7 +165,7 @@
             <span class="feature-count">02 — RESILIENCE</span>
             <div class="feature-card-copy"><span class="feature-index">02</span><h3>SURVIVE</h3><p>Adapt to hostile environments and unpredictable threats.</p></div>
           </a>
-          <a class="feature-card feature-discover reveal" href="24-discover-card.html" aria-label="Learn how to discover the signal">
+          <a class="feature-card feature-discover reveal" href="24-discover.html" aria-label="Learn how to discover the signal">
             <span class="feature-count">03 — THE SIGNAL</span>
             <div class="feature-card-copy"><span class="feature-index">03</span><h3>DISCOVER</h3><p>Uncover secrets buried across the edge of the galaxy.</p></div>
           </a>
@@ -219,14 +228,14 @@
   <footer class="site-footer">
     <div class="footer-main section-shell">
       <div class="footer-brand">
-        <a class="wordmark" href="24-home-footer.html" aria-label="NEBULA home"><span class="wordmark-mark" aria-hidden="true"></span>NEBULA</a>
+        <a class="wordmark" href="#home" aria-label="NEBULA home"><span class="wordmark-mark" aria-hidden="true"></span>NEBULA</a>
         <p>A universe without edges.<br>A story without end.</p>
         <span class="studio-name">AN ORIGINAL EXPERIENCE BY<br><b>ORBITAL FOUNDRY</b></span>
       </div>
       <div class="footer-nav">
         <p class="footer-label">TRANSMISSION CHANNELS</p>
         <div class="footer-links">
-          <a href="24-universe-footer.html">Universe</a><a href="24-archive-footer.html">Archive</a><a href="24-story-footer.html">Story</a><a href="24-media-footer.html">Media</a>
+          <a href="#universe">Universe</a><a href="#archive">Archive</a><a href="#story">Story</a><a href="#media">Media</a>
         </div>
       </div>
       <div class="footer-social">

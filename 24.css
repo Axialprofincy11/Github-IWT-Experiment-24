@@ -57,16 +57,17 @@ a:focus-visible, input:focus-visible + .menu-button {
   z-index: 100;
   inset: 0 0 auto;
   min-height: 82px;
-  border-bottom: 1px solid rgba(255,255,255,.1);
-  background: rgba(8, 9, 13, .68);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(196,225,239,.2);
+  background: rgba(8, 11, 17, .34);
+  box-shadow: inset 0 1px rgba(255,255,255,.06), 0 10px 35px rgba(0,0,0,.16);
+  backdrop-filter: blur(16px) saturate(145%);
+  -webkit-backdrop-filter: blur(16px) saturate(145%);
   animation: nav-darken linear both;
   animation-timeline: scroll();
   animation-range: 0 420px;
 }
 @keyframes nav-darken {
-  to { background: rgba(8, 9, 13, .94); border-color: rgba(255,255,255,.06); }
+  to { background: rgba(8, 11, 17, .58); border-color: rgba(196,225,239,.12); }
 }
 .nav-shell {
   width: min(1440px, calc(100% - 96px));
@@ -538,7 +539,9 @@ a:focus-visible, input:focus-visible + .menu-button {
     gap: 0;
     padding: 8px 20px 20px;
     border-bottom: 1px solid var(--line);
-    background: rgba(8,9,13,.97);
+    background: rgba(8,9,13,.82);
+    backdrop-filter: blur(16px) saturate(145%);
+    -webkit-backdrop-filter: blur(16px) saturate(145%);
     opacity: 0;
     pointer-events: none;
     transform: translateY(-8px);
@@ -656,10 +659,22 @@ a:focus-visible, input:focus-visible + .menu-button {
     radial-gradient(2px 2px at 43% 24%, rgba(255,255,255,.75) 99%, transparent),
     radial-gradient(1px 1px at 61% 72%, rgba(190,230,255,.7) 99%, transparent),
     radial-gradient(1px 1px at 83% 32%, rgba(255,255,255,.9) 99%, transparent),
-    radial-gradient(2px 2px at 94% 67%, rgba(179,222,255,.7) 99%, transparent);
+    radial-gradient(2px 2px at 94% 67%, rgba(179,222,255,.7) 99%, transparent),
+    radial-gradient(1px 1px at 14% 42%, rgba(255,255,255,.72) 99%, transparent),
+    radial-gradient(1px 1px at 32% 86%, rgba(203,233,255,.66) 99%, transparent),
+    radial-gradient(1px 1px at 52% 51%, rgba(255,255,255,.78) 99%, transparent),
+    radial-gradient(1px 1px at 72% 14%, rgba(196,228,255,.72) 99%, transparent),
+    radial-gradient(1.5px 1.5px at 89% 84%, rgba(255,255,255,.82) 99%, transparent),
+    radial-gradient(1px 1px at 5% 78%, rgba(190,224,255,.68) 99%, transparent),
+    radial-gradient(1px 1px at 38% 8%, rgba(255,255,255,.72) 99%, transparent),
+    radial-gradient(1px 1px at 67% 91%, rgba(211,238,255,.72) 99%, transparent),
+    radial-gradient(1.5px 1.5px at 77% 57%, rgba(255,255,255,.8) 99%, transparent),
+    radial-gradient(1px 1px at 20% 27%, rgba(190,224,255,.72) 99%, transparent),
+    radial-gradient(1px 1px at 57% 35%, rgba(255,255,255,.7) 99%, transparent),
+    radial-gradient(1px 1px at 97% 9%, rgba(202,235,255,.74) 99%, transparent);
   background-size: 460px 360px;
   opacity: .58;
-  animation: star-drift 70s linear infinite;
+  animation: star-drift 48s linear infinite, star-twinkle 4.6s ease-in-out infinite alternate;
 }
 .hero-sky::after {
   background:
@@ -769,6 +784,10 @@ a:focus-visible, input:focus-visible + .menu-button {
 
 @keyframes star-drift {
   to { background-position: 460px 360px; }
+}
+@keyframes star-twinkle {
+  from { opacity: .34; }
+  to { opacity: .66; }
 }
 
 @media (max-width: 760px) {
@@ -952,13 +971,6 @@ body, .site-footer { background-color: var(--black); }
   .hero-landscape { transform: none; }
 }
 
-:root {
-  --planet-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath fill='%23f4e3b2' d='M5 24l1.2 3.1L9.3 28.3l-3.1 1.2L5 32.6l-1.2-3.1L.7 28.3l3.1-1.2zM10 34l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM3 16l.7 1.8 1.8.7-1.8.7L3 21l-.7-1.8-1.8-.7 1.8-.7z'/%3E%3Cellipse cx='20' cy='17' rx='13' ry='4.5' transform='rotate(-28 20 17)' fill='none' stroke='%23e4f6ff' stroke-width='1.5'/%3E%3Ccircle cx='20' cy='17' r='7' fill='%2367c3d2'/%3E%3Cpath d='M20 10a7 7 0 0 0-2 13.7 12 12 0 0 0 6.8-11.2A6.9 6.9 0 0 0 20 10z' fill='%234b91a0'/%3E%3Ccircle cx='17.5' cy='14.5' r='1.4' fill='%23f4f8fa' fill-opacity='.78'/%3E%3C/svg%3E") 20 17, auto;
-}
-@media (hover: hover) and (pointer: fine) {
-  body, a, button, input, label { cursor: var(--planet-cursor); }
-}
-
 .gallery-hit-area {
   position: absolute;
   z-index: 2;
@@ -972,4 +984,189 @@ body, .site-footer { background-color: var(--black); }
 .gallery-hit-area:focus-visible {
   outline: 2px solid var(--cyan);
   outline-offset: 4px;
+}
+
+/* Immersive, CSS-only flight-deck details */
+.hero {
+  perspective: 1200px;
+}
+.hero-sky::before {
+  transition: opacity 1s ease;
+}
+.hero:hover .hero-sky::before {
+  opacity: .8;
+}
+.hero-planet {
+  transition: opacity .8s ease, filter .8s ease;
+}
+.hero:hover .hero-planet {
+  opacity: .82;
+  filter: saturate(.86) brightness(.9);
+}
+.hero-planet::before {
+  animation: ring-signal 8s ease-in-out infinite;
+}
+.hero-planet::after {
+  animation: moon-signal 5s ease-in-out infinite;
+}
+.hero-hud {
+  position: absolute;
+  z-index: 1;
+  top: 24%;
+  right: 7%;
+  display: grid;
+  justify-items: center;
+  gap: 11px;
+  width: 116px;
+  color: rgba(224,243,250,.68);
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-shadow: 0 1px 9px rgba(0,0,0,.9);
+  pointer-events: none;
+  animation: hud-arrive 1.2s .6s both;
+}
+.hud-label { color: var(--cyan); }
+.hud-radar {
+  position: relative;
+  display: grid;
+  width: 58px;
+  aspect-ratio: 1;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(151,221,238,.42);
+  border-radius: 50%;
+  background:
+    linear-gradient(rgba(151,221,238,.12), rgba(151,221,238,.12)) center / 1px 100% no-repeat,
+    linear-gradient(90deg, rgba(151,221,238,.12), rgba(151,221,238,.12)) center / 100% 1px no-repeat,
+    radial-gradient(circle, rgba(101,217,242,.12), transparent 68%);
+  box-shadow: 0 0 24px rgba(101,217,242,.1), inset 0 0 18px rgba(101,217,242,.08);
+}
+.hud-radar::before, .hud-radar::after {
+  position: absolute;
+  inset: 8px;
+  content: "";
+  border: 1px solid rgba(151,221,238,.22);
+  border-radius: 50%;
+}
+.hud-radar::after {
+  inset: 18px;
+}
+.hud-radar i {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 72%, rgba(101,217,242,.42) 100%);
+  animation: radar-sweep 7s linear infinite;
+}
+.hud-readout {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+.hud-readout i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 9px var(--cyan);
+  animation: signal-pulse 2s ease-in-out infinite;
+}
+.hud-readout b {
+  color: var(--cyan);
+  font-weight: 600;
+}
+.scroll-cue .scroll-line {
+  transform-origin: left;
+  animation: cue-scan 2.4s ease-in-out infinite;
+}
+
+.world-card, .feature-card, .archive-card, .gallery-item {
+  transform: translateZ(0);
+  transition: transform .45s cubic-bezier(.2,.7,.2,1), border-color .35s ease, box-shadow .35s ease;
+}
+.world-card:hover, .world-card:focus-visible,
+.feature-card:hover, .feature-card:focus-visible,
+.archive-card:hover, .archive-card:focus-visible,
+.gallery-item:hover, .gallery-item:focus-within {
+  transform: translateY(-7px);
+}
+.world-card::before, .feature-card::before, .gallery-image {
+  will-change: transform;
+}
+.feature-card-copy, .world-copy {
+  transition: transform .4s cubic-bezier(.2,.7,.2,1);
+}
+.world-card:hover .world-copy, .world-card:focus-visible .world-copy,
+.feature-card:hover .feature-card-copy, .feature-card:focus-visible .feature-card-copy {
+  transform: translateY(-5px);
+}
+.archive-card {
+  isolation: isolate;
+}
+.archive-card::before {
+  position: absolute;
+  z-index: -1;
+  top: -40%;
+  left: -65%;
+  width: 45%;
+  height: 180%;
+  content: "";
+  background: linear-gradient(90deg, transparent, rgba(101,217,242,.09), transparent);
+  transform: rotate(22deg);
+  transition: left .7s cubic-bezier(.2,.7,.2,1);
+  pointer-events: none;
+}
+.archive-card:hover::before, .archive-card:focus-visible::before {
+  left: 125%;
+}
+.nav-cta, .social-links a {
+  transition: color .25s ease, background .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+}
+.social-links a:hover, .social-links a:focus-visible {
+  transform: translateY(-3px);
+}
+
+@keyframes radar-sweep {
+  to { transform: rotate(1turn); }
+}
+@keyframes ring-signal {
+  50% { opacity: .55; transform: rotate(-24deg) scale(1.025); }
+}
+@keyframes moon-signal {
+  50% { box-shadow: 0 0 20px 6px rgba(101,217,242,.42), 0 0 0 8px rgba(101,217,242,.1); }
+}
+@keyframes cue-scan {
+  50% { transform: scaleX(.55); opacity: .55; }
+}
+@keyframes hud-arrive {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+  .hero-hud {
+    top: 16%;
+    right: 8%;
+    gap: 7px;
+    width: 90px;
+    font-size: 6px;
+  }
+  .hud-radar { width: 44px; }
+  .hud-radar::after { inset: 15px; }
+  .hud-radar::before { inset: 6px; }
+}
+@media (max-width: 390px) {
+  .hero-hud { top: 14%; right: 6%; transform: scale(.88); transform-origin: top right; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-hud, .hud-radar i, .hero-planet::before, .hero-planet::after,
+  .scroll-cue .scroll-line {
+    animation: none !important;
+  }
+  .world-card, .feature-card, .archive-card, .gallery-item,
+  .world-copy, .feature-card-copy, .archive-card::before {
+    transition: none !important;
+  }
 }
