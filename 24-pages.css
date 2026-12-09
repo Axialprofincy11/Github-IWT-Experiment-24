@@ -1,0 +1,107 @@
+.destination-page { min-height: 100vh; background: #050609; }
+.destination-header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: min(1240px, calc(100% - 48px));
+  min-height: 82px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(209,224,238,.12);
+}
+.destination-home {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--heading);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+.destination-home .wordmark-mark { flex: 0 0 20px; }
+.destination-return {
+  color: var(--cyan);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.destination-scene {
+  position: relative;
+  display: grid;
+  min-height: min(760px, calc(100vh - 82px));
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 72px 24px;
+  text-align: center;
+  background-color: #080a10;
+}
+.destination-scene::before, .destination-scene::after {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  content: "";
+}
+.destination-scene::before {
+  background:
+    linear-gradient(0deg, #050609 0%, rgba(5,6,9,.78) 15%, rgba(5,6,9,.52) 65%, #050609 100%),
+    var(--scene-image, url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=85")) center / cover;
+  filter: saturate(.62) brightness(.66);
+  transform: scale(1.02);
+}
+.destination-scene::after {
+  background:
+    radial-gradient(ellipse at 50% 42%, rgba(103,195,210,.12), transparent 38%),
+    radial-gradient(ellipse at 78% 68%, rgba(139,67,82,.12), transparent 32%);
+}
+.destination-copy { width: min(760px, 100%); }
+.destination-eyebrow {
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.destination-copy h1 {
+  margin: 0;
+  font-family: var(--heading);
+  font-size: clamp(62px, 12vw, 132px);
+  font-weight: 600;
+  letter-spacing: .025em;
+  line-height: .88;
+  text-wrap: balance;
+}
+.destination-copy h1 span { color: var(--cyan); }
+.destination-description {
+  max-width: 570px;
+  margin: 26px auto 0;
+  color: rgba(242,244,247,.72);
+  font-size: 14px;
+  line-height: 1.9;
+}
+.destination-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 32px;
+}
+.destination-note {
+  margin-top: 48px;
+  color: rgba(242,244,247,.42);
+  font-size: 8px;
+  letter-spacing: .18em;
+}
+.destination-scene[data-scene="desert"] { --scene-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2000&q=85"); }
+.destination-scene[data-scene="ice"] { --scene-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85"); }
+.destination-scene[data-scene="forest"] { --scene-image: url("https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=2000&q=85"); }
+.destination-scene[data-scene="signal"] { --scene-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=85"); }
+.destination-scene[data-scene="ruins"] { --scene-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=2000&q=85"); }
+@media (max-width: 600px) {
+  .destination-header { width: calc(100% - 36px); min-height: 68px; }
+  .destination-copy h1 { font-size: clamp(56px, 16vw, 86px); }
+  .destination-description { font-size: 12px; }
+  .destination-actions { align-items: stretch; flex-direction: column; width: min(290px, 100%); margin-inline: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .destination-scene::before { transform: none; }
+}
