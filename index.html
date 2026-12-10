@@ -8,7 +8,7 @@
   <meta property="og:title" content="NEBULA - Beyond the Known Universe">
   <meta property="og:description" content="Explore forgotten worlds and uncover the signal beyond the stars.">
   <meta property="og:type" content="website">
-  <title>NEBULA — Beyond the Known Universe</title>
+  <title>NEBULA ” Beyond the Known Universe</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='27' fill='%2308090d' stroke='%2365d9f2' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='27' ry='9' fill='none' stroke='%2365d9f2' stroke-width='2' transform='rotate(-35 32 32)'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%2365d9f2'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -71,29 +71,43 @@
           </div>
           <p class="section-intro">No two horizons are alike. Follow the signal across a living galaxy, where every world keeps its own secrets.</p>
         </div>
-        <div class="world-grid">
-          <a class="world-card world-aurelis reveal" href="24-aurelis.html" aria-label="Explore Aurelis, the lost desert world">
-            <span class="world-number">01 / LOST DESERT</span>
-            <span class="world-copy"><span class="world-type">ARID / RUINED</span><span class="world-name">AURELIS</span><span class="world-description">The old empire sleeps beneath oceans of gold.</span></span>
-            <span class="world-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="world-card world-vydris reveal" href="24-vydris.html" aria-label="Explore Vydris, the frozen ocean world">
-            <span class="world-number">02 / FROZEN OCEAN</span>
-            <span class="world-copy"><span class="world-type">CRYOGENIC / OCEANIC</span><span class="world-name">VYDRIS</span><span class="world-description">Beneath the ice, something is listening.</span></span>
-            <span class="world-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="world-card world-krypton reveal" href="24-krypton.html" aria-label="Explore Krypton, the volcanic frontier">
-            <span class="world-number">03 / VOLCANIC FRONTIER</span>
-            <span class="world-copy"><span class="world-type">EXTREME / UNSTABLE</span><span class="world-name">KRYPTON</span><span class="world-description">A world in revolt, where nothing stays buried.</span></span>
-            <span class="world-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a class="world-card world-elysium reveal" href="24-elysium.html" aria-label="Explore Elysium, the overgrown wild">
-            <span class="world-number">04 / OVERGROWN WILD</span>
-            <span class="world-copy"><span class="world-type">BIOSPHERE / UNCHARTED</span><span class="world-name">ELYSIUM</span><span class="world-description">An endless green shaped by a mind of its own.</span></span>
-            <span class="world-arrow" aria-hidden="true">↗</span>
-          </a>
+        <div class="world-atlas" data-world-atlas data-world="aurelis">
+          <div class="atlas-scene" aria-hidden="true">
+            <div class="atlas-orbit atlas-orbit-one"></div>
+            <div class="atlas-orbit atlas-orbit-two"></div>
+            <div class="atlas-globe">
+              <div class="atlas-globe-surface">
+                <span class="atlas-world-image atlas-world-image-aurelis"></span>
+                <span class="atlas-world-image atlas-world-image-vydris"></span>
+                <span class="atlas-world-image atlas-world-image-krypton"></span>
+                <span class="atlas-world-image atlas-world-image-elysium"></span>
+              </div>
+              <span class="atlas-globe-pin"></span>
+              <span class="atlas-globe-shine"></span>
+            </div>
+            <span class="atlas-coordinate atlas-coordinate-top">SECTOR 09 / DEEP SPACE</span>
+            <span class="atlas-coordinate atlas-coordinate-bottom">SIGNAL LOCKED <i></i> 09.84</span>
+          </div>
+          <div class="atlas-console">
+            <div class="atlas-world-copy" aria-live="polite">
+              <p class="atlas-world-kicker" data-atlas-kicker>01 / ARID · RUINED</p>
+              <h3 data-atlas-name>AURELIS</h3>
+              <p class="atlas-world-description" data-atlas-description>Golden dunes hide the capital of a vanished empire. The signal is strongest beneath the old city.</p>
+              <div class="atlas-readouts">
+                <div><span>CONDITIONS</span><strong data-atlas-condition>Dry / arid</strong></div>
+                <div><span>ANOMALY</span><strong data-atlas-anomaly>Buried signal</strong></div>
+              </div>
+              <a class="button button-primary atlas-land-button" data-atlas-link href="24-aurelis.html">Land on Aurelis <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="atlas-levels" role="group" aria-label="Choose a world">
+              <button class="atlas-level" type="button" data-world-choice="aurelis" aria-pressed="true"><span>01</span><b>Aurelis</b><i>LOST DESERT</i></button>
+              <button class="atlas-level" type="button" data-world-choice="vydris" aria-pressed="false"><span>02</span><b>Vydris</b><i>FROZEN OCEAN</i></button>
+              <button class="atlas-level" type="button" data-world-choice="krypton" aria-pressed="false"><span>03</span><b>Krypton</b><i>VOLCANIC FRONTIER</i></button>
+              <button class="atlas-level" type="button" data-world-choice="elysium" aria-pressed="false"><span>04</span><b>Elysium</b><i>OVERGROWN WILD</i></button>
+            </div>
+          </div>
         </div>
-        <div class="section-footnote"><span>04</span> WORLDS DISCOVERED <span class="footnote-line"></span> INFINITE POSSIBILITIES</div>
+        <div class="section-footnote"><span>04</span> WORLDS DISCOVERED <span class="footnote-line"></span> CHOOSE YOUR NEXT LANDING</div>
       </div>
     </section>
 
@@ -158,21 +172,53 @@
         </div>
         <div class="feature-grid">
           <a class="feature-card feature-explore reveal" href="24-explore.html" aria-label="Explore the frontier">
-            <span class="feature-count">01 — RANGE</span>
+            <span class="feature-count">01 ” RANGE</span>
             <div class="feature-card-copy"><span class="feature-index">01</span><h3>EXPLORE</h3><p>Discover mysterious planets and forgotten civilizations.</p></div>
           </a>
           <a class="feature-card feature-survive reveal" href="24-survive.html" aria-label="Learn how to survive the frontier">
-            <span class="feature-count">02 — RESILIENCE</span>
+            <span class="feature-count">02 ” RESILIENCE</span>
             <div class="feature-card-copy"><span class="feature-index">02</span><h3>SURVIVE</h3><p>Adapt to hostile environments and unpredictable threats.</p></div>
           </a>
           <a class="feature-card feature-discover reveal" href="24-discover.html" aria-label="Learn how to discover the signal">
-            <span class="feature-count">03 — THE SIGNAL</span>
+            <span class="feature-count">03 ” THE SIGNAL</span>
             <div class="feature-card-copy"><span class="feature-index">03</span><h3>DISCOVER</h3><p>Uncover secrets buried across the edge of the galaxy.</p></div>
           </a>
           <a class="feature-card feature-evolve reveal" href="24-evolve.html" aria-label="Learn how to evolve your equipment">
-            <span class="feature-count">04 — BECOMING</span>
+            <span class="feature-count">04 ” BECOMING</span>
             <div class="feature-card-copy"><span class="feature-index">04</span><h3>EVOLVE</h3><p>Customize your equipment and define your abilities.</p></div>
           </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="signal-status section-pad" id="signal-status" aria-labelledby="signal-status-title">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span class="section-number">05</span> Live field data</p>
+            <h2 id="signal-status-title">SIGNAL<br><span>ACTIVITY.</span></h2>
+          </div>
+          <p class="section-intro">Every recovered fragment strengthens the signal and reveals another sector of the unknown.</p>
+        </div>
+        <div class="signal-status-grid">
+          <article class="status-card reveal">
+            <span class="status-label">SIGNAL STABILITY</span>
+            <strong>84.6<small>%</small></strong>
+            <span class="status-track"><i style="--status:84.6%"></i></span>
+            <p>Up 12.4% since the last transmission.</p>
+          </article>
+          <article class="status-card reveal">
+            <span class="status-label">SECTORS MAPPED</span>
+            <strong>09<small>/12</small></strong>
+            <span class="status-track"><i style="--status:75%"></i></span>
+            <p>Three frontier regions remain unresolved.</p>
+          </article>
+          <article class="status-card reveal">
+            <span class="status-label">ACTIVE ARCHIVES</span>
+            <strong>04<small> LIVE</small></strong>
+            <span class="status-track"><i style="--status:66%"></i></span>
+            <p>Recovery teams are comparing 118 fragments.</p>
+          </article>
         </div>
       </div>
     </section>
@@ -208,7 +254,7 @@
             <figcaption><span>04 / AURELIS</span><span>THE QUIET RUINS</span></figcaption>
           </figure>
         </div>
-        <div class="gallery-note"><span class="signal-dot"></span> ARCHIVE UPDATED <span>—</span> 04 NEW TRANSMISSIONS</div>
+        <div class="gallery-note"><span class="signal-dot"></span> ARCHIVE UPDATED <span>”</span> 04 NEW TRANSMISSIONS</div>
       </div>
     </section>
 
@@ -253,5 +299,7 @@
       <span class="platforms">PC <i>·</i> PLAYSTATION <i>·</i> XBOX</span>
     </div>
   </footer>
+  <script src="24-transitions.js" defer></script>
+  <script src="../iwt-enhancements.js" defer></script>
 </body>
 </html>
