@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy NEBULA</title>
+  <link rel="stylesheet" href="24.css">
+  <link rel="stylesheet" href="24-pages.css">
+</head>
+<body class="store-page">
+  <header class="commerce-header">
+    <a class="destination-home" href="index.html"><span class="wordmark-mark" aria-hidden="true"></span>NEBULA</a>
+    <div class="commerce-header-actions"><a href="24-login.html">Sign in</a><a href="index.html">Return</a></div>
+  </header>
+
+  <main class="store-layout">
+    <section>
+      <div class="store-heading">
+        <p class="eyebrow"><span class="signal-dot"></span> Official launch edition</p>
+        <h1>CHOOSE YOUR <span>PATH.</span></h1>
+      </div>
+      <form id="edition-form">
+        <div class="edition-grid" role="radiogroup" aria-label="Choose an edition">
+          <label class="edition" data-edition="standard">
+            <input type="radio" name="edition" value="standard" checked>
+            <span class="edition-copy">
+              <span>Base edition</span>
+              <h2>STANDARD</h2>
+              <p>Full game and launch-world access.</p>
+              <strong>₹4,999</strong>
+            </span>
+          </label>
+          <label class="edition" data-edition="deluxe">
+            <input type="radio" name="edition" value="deluxe">
+            <span class="edition-copy">
+              <span>Expanded edition</span>
+              <h2>DELUXE</h2>
+              <p>Game, digital art book, and signal soundtrack.</p>
+              <strong>₹6,999</strong>
+            </span>
+          </label>
+          <label class="edition" data-edition="founder">
+            <input type="radio" name="edition" value="founder">
+            <span class="edition-copy">
+              <span>Limited edition</span>
+              <h2>FOUNDER</h2>
+              <p>Deluxe content plus founder cosmetics.</p>
+              <strong>₹8,999</strong>
+            </span>
+          </label>
+        </div>
+      </form>
+    </section>
+
+    <aside class="checkout-panel" aria-labelledby="checkout-title">
+      <p class="eyebrow"><span class="signal-dot"></span> Order summary</p>
+      <h2 id="checkout-title">SECURE CHECKOUT</h2>
+      <div class="order-line"><span>Edition</span><strong id="summary-edition">Standard</strong></div>
+      <div class="order-line"><span>Platform</span><strong>PC / Digital</strong></div>
+      <div class="order-line"><span>Delivery</span><strong>Instant access</strong></div>
+      <div class="order-total"><span>Total</span><strong id="summary-price">₹4,999</strong></div>
+      <form class="checkout-form" id="checkout-form">
+        <div class="field">
+          <label for="buyer-email">Email for receipt</label>
+          <input id="buyer-email" name="buyer-email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="card-name">Name on card</label>
+          <input id="card-name" name="card-name" autocomplete="cc-name" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="card-number">Card number</label>
+            <input id="card-number" name="card-number" inputmode="numeric" autocomplete="cc-number" minlength="12" maxlength="19" placeholder="4242 4242 4242 4242" required>
+          </div>
+          <div class="field">
+            <label for="card-expiry">Expiry</label>
+            <input id="card-expiry" name="card-expiry" inputmode="numeric" autocomplete="cc-exp" maxlength="5" placeholder="MM/YY" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="card-cvc">Security code</label>
+            <input id="card-cvc" name="card-cvc" inputmode="numeric" autocomplete="cc-csc" minlength="3" maxlength="4" placeholder="CVC" required>
+          </div>
+          <div class="field">
+            <label for="card-postcode">Postal code</label>
+            <input id="card-postcode" name="card-postcode" autocomplete="postal-code" required>
+          </div>
+        </div>
+        <button class="button button-primary checkout-submit" type="submit">Complete purchase <span aria-hidden="true">↗</span></button>
+        <p class="checkout-message" id="checkout-message" role="status"></p>
+      </form>
+      <p class="demo-note">Demo checkout — no payment is processed</p>
+    </aside>
+  </main>
+  <script src="24-commerce.js" defer></script>
+</body>
+</html>
